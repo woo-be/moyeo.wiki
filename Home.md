@@ -3,7 +3,7 @@
 * [1주차(2월 26일 ~ 3월 3일)](https://github.com/woo-be/moyeo/wiki/1%EC%A3%BC%EC%B0%A8-(-230226-~-230303-))
   - 2월 27일
   - 2월 28일
-  - 2월 29일
+  - [2월 29일](https://github.com/woo-be/moyeo/wiki/1%EC%A3%BC%EC%B0%A8-(-230226-~-230303-)#2023-02-29)
   - 3월 1일
   - 3월 3일
 

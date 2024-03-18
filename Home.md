@@ -1,1 +1,1 @@
-* * Welcome to the moyeo wiki!
+* Welcome to the moyeo wiki!

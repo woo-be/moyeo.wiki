@@ -1,14 +1,14 @@
 # 회의록
 
-* [1주차(2월 26일 ~ 3월 3일)](https://github.com/woo-be/moyeo/wiki/1%EC%A3%BC%EC%B0%A8-(-230226-~-230303-))
+* [1주차 ( 2월 26일 ~ 3월 3일 )](https://github.com/woo-be/moyeo/wiki/1%EC%A3%BC%EC%B0%A8-(-230226-~-230303-))
 
-* [2주차(3월 4일 ~ 3월 10일)](https://github.com/woo-be/moyeo/wiki/2%EC%A3%BC%EC%B0%A8-(-230304-~-230310-))
+* [2주차 ( 3월 4일 ~ 3월 10일 )](https://github.com/woo-be/moyeo/wiki/2%EC%A3%BC%EC%B0%A8-(-230304-~-230310-))
 
-* 3주차(3월 11일 ~ 3월 17일)
+* 3주차 ( 3월 11일 ~ 3월 17일 )
 
-* [4주차(3월 18일 ~ 3월 24일)](https://github.com/woo-be/moyeo/wiki/4%EC%A3%BC%EC%B0%A8(-240318-~-240324))
+* [4주차 (3월 18일 ~ 3월 24일 )](https://github.com/woo-be/moyeo/wiki/4%EC%A3%BC%EC%B0%A8(-240318-~-240324))
 
-* [5주차(3월 25일 ~ 3월 31일)](https://github.com/woo-be/moyeo/wiki/5%EC%A3%BC%EC%B0%A8-(-240325-~-240331-))
+* [5주차 ( 3월 25일 ~ 3월 31일 )](https://github.com/woo-be/moyeo/wiki/5%EC%A3%BC%EC%B0%A8-(-240325-~-240331-))
 
-* [6주차(4월 1일 ~ 4월 7일)](https://github.com/woo-be/moyeo/wiki/6%EC%A3%BC%EC%B0%A8-(-240401-~-240407-))
+* [6주차 ( 4월 1일 ~ 4월 7일 )](https://github.com/woo-be/moyeo/wiki/6%EC%A3%BC%EC%B0%A8-(-240401-~-240407-))
  

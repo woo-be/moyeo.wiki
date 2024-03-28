@@ -8,6 +8,7 @@
   - 3월 3일
 
 * [2주차(3월 4일 ~ 3월 10일)](https://github.com/woo-be/moyeo/wiki/2%EC%A3%BC%EC%B0%A8-(-230304-~-230310-))
+
   - 3월 3일
   - 3월 6일
   - 3월 7일
@@ -21,7 +22,7 @@
   - 3월 15일
   - 3월 16일
 
-* [4주차(3월 18일 ~ 3월 24일)](https://github.com/woo-be/moyeo/wiki/4%EC%A3%BC%EC%B0%A8(-240318-~-240324-))
+* [4주차(3월 18일 ~ 3월 24일)](https://github.com/woo-be/moyeo/wiki/4%EC%A3%BC%EC%B0%A8(-240318-~-240324))
   - 3월 18일
   - 3월 19일
   - 3월 20일

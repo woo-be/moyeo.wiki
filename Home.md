@@ -11,4 +11,6 @@
 * [5주차 ( 3월 25일 ~ 3월 31일 )](https://github.com/woo-be/moyeo/wiki/5%EC%A3%BC%EC%B0%A8-(-240325-~-240331-))
 
 * [6주차 ( 4월 1일 ~ 4월 7일 )](https://github.com/woo-be/moyeo/wiki/6%EC%A3%BC%EC%B0%A8-(-240401-~-240407-))
+
+* [7주차 ( 4월 8일 ~ 4월 12일 )](https://github.com/woo-be/moyeo/wiki/7%EC%A3%BC%EC%B0%A8-(-240408-~-240412-))
  

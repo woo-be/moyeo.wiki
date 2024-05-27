@@ -22,4 +22,4 @@
 
 * [11주차 ( 5월 6일 ~ 5월 10일 )](https://github.com/woo-be/moyeo/wiki/11%EC%A3%BC%EC%B0%A8-(-240506-~-240510-))
 
-* [12주차 ( 5월 13일 ~ 5월 17일 )](https://github.com/woo-be/moyeo/wiki/10%EC%A3%BC%EC%B0%A8-(-240429-~-240503-))
+* [12주차 ( 5월 13일 ~ 5월 17일 )](https://github.com/woo-be/moyeo/wiki/12%EC%A3%BC%EC%B0%A8-(-240513-~-240517-))
